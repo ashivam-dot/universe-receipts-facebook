@@ -770,7 +770,7 @@
     "caption": "Why Saturn's Rings VANISHED From Galileo\n\nWhen Galileo first observed Saturn in 1610, his telescope was too blurry to show rings. Sourced from NASA historical archives and Cassini mission data.\n\nSources: en.wikipedia.org, science.gsfc.nasa.gov, space.com, planetary.org, library.si.edu, web.archive.org, astronomy.com\n\nResearched and written by Universe Receipts. Narrated with a synthetic voice.\n\n#space #saturn #galileo",
     "youtube_url": "https://www.youtube.com/shorts/J8ILGbRbrTI",
     "sent_at": "2026-10-30T23:00:56.102Z",
-    "views": 750,
+    "views": 751,
     "stored": true
   },
   "ep260": {
@@ -887,7 +887,7 @@
     "caption": "The Comet Panic of 1910\n\nWhen astronomers found poison gas in Halley's Comet, people panicked and bought comet pills for an apocalypse that never happened.\n\nSources: livelyhistory.com, spacedaily.com, sciencehistory.org, allthatsinteresting.com, deadlycurious.com\n\nResearched and written by Universe Receipts. Narrated with a synthetic voice.\n\n#space #halleyscomet #astronomy",
     "youtube_url": "https://www.youtube.com/shorts/eJiXqIf91E8",
     "sent_at": "2026-11-07T02:30:15.726Z",
-    "views": 437,
+    "views": 438,
     "stored": true
   },
   "ep356": {
@@ -905,7 +905,7 @@
     "caption": "The Frozen Heart of Pluto\n\nNASA's New Horizons mission revealed that Pluto features towering water-ice mountains and a collapsing nitrogen atmosphere.\n\nSources: en.wikipedia.org, nature.com, scientificamerican.com, planetary.org, web.archive.org, astronomy.com\n\nResearched and written by Universe Receipts. Narrated with a synthetic voice.\n\n#space #pluto #nasa",
     "youtube_url": "https://www.youtube.com/shorts/FqK0T8XIKXg",
     "sent_at": "2026-11-09T02:30:17.854Z",
-    "views": 1503,
+    "views": 1504,
     "stored": true
   },
   "ep359": {
@@ -995,7 +995,7 @@
     "caption": "Jupiter's Invisible Magnetic Monster\n\nJupiter's magnetic field forms an invisible bubble so vast its tail reaches Saturn's orbit. Powered by metallic hydrogen and volcanic moons, it unleashes permanent auroras 100 times stronger than Earth's.\n\nSources: en.wikipedia.org, science.nasa.gov, missionjuno.swri.edu, lasp.colorado.edu, space.com, web.archive.org\n\nResearched and written by Universe Receipts. Narrated with a synthetic voice.\n\n#space #jupiter #nasa",
     "youtube_url": "https://www.youtube.com/shorts/ae1pV93z8q8",
     "sent_at": "2026-11-13T00:02:25.270Z",
-    "views": 1474,
+    "views": 1475,
     "stored": true
   },
   "ep381": {
@@ -1049,7 +1049,7 @@
     "caption": "The Moon's First Rover That Never Gave Up\n\nIn 1970, the Soviet Union landed Lunokhod 1 on the Moon for a three-day mission. Decades later, an Earth laser pinged the forgotten rover and it fired right back.\n\nSources: en.wikipedia.org, space.com, web.archive.org\n\nResearched and written by Universe Receipts. Narrated with a synthetic voice.\n\n#space #moon #rover",
     "youtube_url": "https://www.youtube.com/shorts/jQkifLo0uyM",
     "sent_at": "2026-11-18T00:03:46.524Z",
-    "views": 1221,
+    "views": 1223,
     "stored": false
   },
   "ep396": {
@@ -1160,6 +1160,15 @@
     "views": 0,
     "stored": true
   },
+  "ep472": {
+    "id": "ep472",
+    "title": "How Art Pastels Revealed the True Face of Mars",
+    "caption": "How Art Pastels Revealed the True Face of Mars\n\nBefore computers processed the first close-up data from Mars, NASA engineers hand-colored a pixel printout using pastels. Mariner 4 revealed a cold, cratered world instead of a living planet.\n\nSources: en.wikipedia.org, science.nasa.gov, web.archive.org, marsdaily.com, filmer.blogspot.com\n\nResearched and written by Universe Receipts. Narrated with a synthetic voice.\n\n#space #mariner4 #mars",
+    "youtube_url": "https://www.youtube.com/shorts/WeME9cik3Cc",
+    "sent_at": "2026-11-29T00:00:00+00:00",
+    "views": 0,
+    "stored": true
+  },
   "ep487": {
     "id": "ep487",
     "title": "How NASA Saved Curiosity With a Human Trick",
@@ -1184,6 +1193,15 @@
     "caption": "The Million-Times-Faster Star Hunt\n\nNASA's Fermi telescope gathered open data that choked supercomputers for centuries of processing. Borrowing math from quantum cryptography solved the search in ten hours.\n\nSources: science.nasa.gov, universetoday.com, tech.yahoo.com, casrai.org, en.wikipedia.org, www-glast.stanford.edu\n\nResearched and written by Universe Receipts. Narrated with a synthetic voice.\n\n#space #nasa #astronomy",
     "youtube_url": "https://www.youtube.com/shorts/vd4KQGvcHYI",
     "sent_at": "2026-11-25T17:30:00+00:00",
+    "views": 0,
+    "stored": true
+  },
+  "ep512": {
+    "id": "ep512",
+    "title": "How a Space Ban Created a New Station",
+    "caption": "How a Space Ban Created a New Station\n\nWhen US law barred Chinese astronauts from the International Space Station, China responded by building its own modular outpost and a telescope that dwarfs Hubble.\n\nSources: en.wikipedia.org, web.archive.org, planetary.org, scientificamerican.com\n\nResearched and written by Universe Receipts. Narrated with a synthetic voice.\n\n#space #tiangong #nasa",
+    "youtube_url": "https://www.youtube.com/shorts/93nUC3qLl8Q",
+    "sent_at": "2026-11-29T02:30:00+00:00",
     "views": 0,
     "stored": true
   },
